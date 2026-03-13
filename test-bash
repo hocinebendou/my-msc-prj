@@ -1,3 +1,5 @@
 #!/usr/bin/env bash
 
-echo "Hello Hocine!"
+name="Hocine"
+echo "Hello $name!"
+
